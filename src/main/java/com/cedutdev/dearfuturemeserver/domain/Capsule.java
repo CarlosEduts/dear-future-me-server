@@ -1,10 +1,7 @@
 package com.cedutdev.dearfuturemeserver.domain;
 
 import jakarta.persistence.*;
-import lombok.AllArgsConstructor;
-import lombok.Getter;
-import lombok.NoArgsConstructor;
-import lombok.Setter;
+import lombok.*;
 
 import java.time.LocalDateTime;
 import java.util.UUID;
@@ -15,6 +12,7 @@ import java.util.UUID;
 @AllArgsConstructor
 @Entity(name = "capsule")
 @Table(name = "capsules")
+@EqualsAndHashCode(of = "id")
 public class Capsule {
 
     @Id
