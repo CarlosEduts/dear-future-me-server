@@ -8,5 +8,5 @@ import java.util.List;
 import java.util.UUID;
 
 public interface CapsuleRepository extends JpaRepository<Capsule, UUID> {
-    List<Capsule> findAllByUnlockAtBefore(LocalDateTime now);
+    List<Capsule> findAllByUnlockDateBefore(LocalDateTime now);
 }

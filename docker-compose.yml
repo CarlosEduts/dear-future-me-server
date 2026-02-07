@@ -1,0 +1,14 @@
+# Banco de dados MySQL para desenvolvimento
+services:
+  database:
+    image: mysql
+    container_name: dearfutureme
+    environment:
+      MYSQL_ROOT_PASSWORD: ${DB_ROOT_PASSWORD}
+    ports:
+      - "3306:3306"
+    volumes:
+      - dearfutureme_data:/var/lib/mysql
+
+volumes:
+  dearfutureme_data:
