@@ -1,14 +1,23 @@
 # Manual testing for Capsule API
 @url = http://localhost:8080/capsule
-@capsule_id = fc29d1ed-2454-4c5c-bae3-7403c75caedf
+@capsule_id = 516a7cb7-a315-49f9-8d34-2a4629d08ce5
 
-### Creating a new capsule
+### Creating a new closed capsule
 POST {{url}}
 Content-Type: application/json
 
 {
-  "message": "Querido eu do futuro, espero que você esteja bem!",
+  "message": "Querido eu do futuro, espero que você esteja bem! (capsula fechada)",
   "unlockDate": "2030-01-01T00:00:00Z"
+}
+
+### Creating a new open capsule
+POST {{url}}
+Content-Type: application/json
+
+{
+  "message": "Querido eu do futuro, espero que você esteja bem! (Capsula aberta)",
+  "unlockDate": "2024-01-01T00:00:00Z"
 }
 
 ### List capsule by id

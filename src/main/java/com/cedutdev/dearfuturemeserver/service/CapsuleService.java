@@ -32,8 +32,9 @@ public class CapsuleService {
                 .findById(id)
                 .orElseThrow(() -> new CapsuleNotFoundException("Capsule with id " + id + " not found"));
 
-        if (capsule.getUnlockDate().isAfter(LocalDateTime.now())) {
-            throw new CapsuleLockedException("Capsule with id " + id + " is locked");
+        LocalDateTime unlockDate = capsule.getUnlockDate();
+        if (unlockDate.isAfter(LocalDateTime.now())) {
+            throw new CapsuleLockedException("Capsule with id " + id + " is locked, will be available at [" + unlockDate + "]");
         }
 
         return mapToResponseDTO(capsule);
