@@ -17,6 +17,11 @@ public class CapsuleController {
 
     private final CapsuleService capsuleService;
 
+    @GetMapping("/count")
+    public ResponseEntity<Long> countCapsule() {
+        return ResponseEntity.ok(capsuleService.countCapsule());
+    }
+
     @PostMapping
     public ResponseEntity<CapsuleResponseDTO> createCapsule(@RequestBody CapsuleRequestDTO capsuleRequestDTO) {
         return ResponseEntity.ok(capsuleService.createCapsule(capsuleRequestDTO));

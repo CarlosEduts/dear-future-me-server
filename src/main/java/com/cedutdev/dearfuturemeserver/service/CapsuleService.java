@@ -18,6 +18,10 @@ public class CapsuleService {
 
     private final CapsuleRepository capsuleRepository;
 
+    public Long countCapsule(){
+        return capsuleRepository.count();
+    }
+
     public CapsuleResponseDTO createCapsule(CapsuleRequestDTO data) {
         Capsule newCapsule = new Capsule();
         newCapsule.setMessage(data.message());
