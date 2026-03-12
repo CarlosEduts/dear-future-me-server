@@ -31,6 +31,6 @@ O projeto foi construído utilizando as tecnologias do ecossistema Java:
 
 ---
 
-## 📝 Licença
+## Licença
 
 Este projeto está sob a licença MIT. Veja o arquivo LICENSE para mais detalhes.
